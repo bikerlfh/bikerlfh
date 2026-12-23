@@ -1,6 +1,6 @@
 # Hi, I'm Luis 👋
 
-🐍 **Python since 2013** | 🏗️ **Senior Backend Engineer**
+**Senior Backend Engineer · Python since 2013**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -15,42 +15,41 @@
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 
-> 11+ years designing backend systems that scale. From high-throughput APIs to real-time ML inference pipelines — I architect it, build it, and ship it.
+I design and build backend systems with Python and Django, and tools that let people work with AI coding agents.
 
-## Current Projects
+🌐 [bikerlfh.github.io](https://bikerlfh.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/bikerlfh)
 
-- 🇨🇦 **[immcad](https://github.com/bikerlfh/immcad)** - AI-assisted case management for Canadian immigration: dynamic IRCC checklists, in-app forms and AI risk detection (Django 5 + Next.js 16)
-- 🔌 **[dmwrapper](https://github.com/bikerlfh/dmwrapper)** - Drop-in LeechCore proxy DLL in pure C that logs and transparently forwards every DMA API call
-- 🖥️ **[DMXProject](https://github.com/bikerlfh/DMXProject)** - Near-real-time DMA memory watcher for Windows: C11 engine over FPGA/PCIe + C++20 Dear ImGui overlay
-- 📚 **[Tlearning](https://github.com/bikerlfh/Tlearning)** - Spaced-repetition language learning app with MCP ingestion from Claude/Cursor (Django + Celery)
-- 🎙️ **[VoiceMiddle](https://github.com/bikerlfh/VoiceMiddle)** - Real-time bidirectional voice translation for macOS via Core Audio taps + a DriverKit virtual microphone
-- 📋 **[toony-dev-core](https://github.com/bikerlfh/toony-dev-core)** - Self-hosted project management platform with AI agent automation (Django 5 + Next.js 15)
-- 🔧 **[toony-mcp](https://github.com/bikerlfh/toony-mcp)** - MCP server exposing 20 tools so Claude can drive projects, issues and workflows in Toony
-- 🤖 **[crashbot](https://github.com/bikerlfh/crashbot)** - AI-powered bot for automated betting on crash-type casino games
-- 🧠 **[crashbot-back](https://github.com/bikerlfh/crashbot-back)** - Real-time crash game prediction backend using neural networks (LSTM/GRU)
-- 🏓 **[probetsapp](https://github.com/bikerlfh/probetsapp)** - Table tennis betting prediction platform with ML-powered analysis
-- ⚡ **[crashbot-lite](https://github.com/bikerlfh/crashbot-lite)** - Lightweight bot for automated betting on Aviator and crash-type games
-- 🍓 **[Argon40-ArgonOne-Fan-Script](https://github.com/bikerlfh/Argon40-ArgonOne-Fan-Script)** - Fan control utilities for Raspberry Pi with LineageOS support
-- 💻 **[bikerlfh.github.io](https://github.com/bikerlfh/bikerlfh.github.io)** - Personal portfolio with a retro CRT terminal aesthetic, no build step
+## What I do
 
-## What I Do
+- **System architecture:** distributed backends, microservices and event-driven systems.
+- **APIs:** REST and GraphQL APIs that handle thousands of requests per second.
+- **AI development workflows:** workflows that make coding agents more reliable, from design and planning to tests and code review.
+- **ML in production:** real-time prediction engines with LSTM/GRU models.
+- **Deployment automation:** built a tool that cut deployment times by 90% on an enterprise integration platform.
+- **Mentoring:** helping junior and mid-level engineers grow.
 
-- **System Architecture** - Designing distributed backends from scratch, microservices, event-driven systems
-- **ML in Production** - Deploying real-time prediction engines with LSTM/GRU neural networks
-- **API Design** - RESTful & GraphQL APIs that handle thousands of requests/sec
-- **Mentoring** - Helping junior & mid engineers level up their backend craft
+## Featured projects
 
-## GitHub Activity
+- 🎙️ **[Vox](https://github.com/bikerlfh/Vox)**: drive Claude Code, Codex and OpenCode by voice. Delegate work, hear when a session finishes or waits, and answer its questions.
+- 📋 **[Toony](https://github.com/bikerlfh/toony-dev-core)**: self-hosted project management with AI agent automation, built with Django 5 and Next.js 15. Its [MCP server](https://github.com/bikerlfh/toony-mcp) gives Claude 20 tools to manage projects, issues and workflows.
+- 🧠 **CrashBot**: an educational project on crash-type casino games, in three parts: a [desktop app](https://github.com/bikerlfh/crashbot) with ML predictions and custom strategies, a [lite version](https://github.com/bikerlfh/crashbot-lite) without AI, and the [backend](https://github.com/bikerlfh/crashbot-back) that serves the LSTM/GRU models over a REST API, WebSockets and a Telegram bot.
+- 🍓 **[Argon ONE fan scripts](https://github.com/bikerlfh/Argon40-ArgonOne-Fan-Script)**: an archive of the Raspberry Pi case scripts, plus my own fan control for LineageOS.
 
-![GitHub Contribution Graph](https://ghchart.rshah.org/bikerlfh)
+## Also building (private)
 
-## Connect
+- 🏭 **Nexus**: a platform to run autonomous agents and workflows across organizations, with human approvals and audit (FastAPI, PostgreSQL and React).
+- 📝 **Meetwise**: a meeting recorder for Linux and macOS that transcribes and identifies speakers on your own computer, then writes the summary.
+- 🧩 **Toony AI Software Factory**: Claude Code plugins for design, planning, TDD and code review.
+- 🗣️ **VoiceMiddle**: real-time, two-way voice translation for calls on macOS.
+- 🇨🇦 **ImmCAD**: AI-assisted case management for Canadian immigration, with dynamic checklists, in-app forms and risk detection.
 
-[![LinkedIn](https://img.shields.io/badge/-Luis_Henriquez-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bikerlfh)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bikerlfh)
+## Tech
 
----
+- **Backend:** Python · Django · FastAPI · Flask · Celery · WebSockets
+- **Data:** PostgreSQL · SQL Server · Redis · MongoDB
+- **AI:** MCP · LLM integrations · TensorFlow
+- **Infrastructure:** AWS · Docker · Nginx · Linux
 
-### Philosophy
+## Philosophy
 
-> "First, solve the problem. Then, write the code." — John Johnson
+> I start with the problem, not the code. That matters even more now that agents can write the code.
